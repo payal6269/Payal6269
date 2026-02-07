@@ -1,35 +1,33 @@
+# 👋 Hi there, I’m Payal
 
+🎓 **B.Tech CSE Student**  
+💡 Passionate about coding, problem-solving, and learning new technologies  
 
+---
 
+## 👩‍💻 About Me
 
-Hi there, I’m Payal 👋
+I enjoy building projects, exploring **Machine Learning**, and strengthening my foundation in **core computer science concepts**.  
+I’m always eager to learn, improve, and apply my skills to **real-world problems**.
 
-🎓 B.Tech CSE Student
+---
 
-💡 Passionate about coding, problem-solving, and learning new technologies
+## 🛠️ Skills & Interests
 
-I enjoy building projects, exploring Machine Learning, and strengthening my foundation in core computer science concepts. I’m always eager to learn, improve, and apply my skills to real-world problems.
+- **Programming Languages:** C, C++, Python, SQL  
+- **Core Concepts:** Data Structures & Algorithms  
+- **Machine Learning:** Basics & hands-on practice  
+- **Development:** Problem solving & project building  
+- **Interests:** Exploring new technologies, continuous learning  
 
-🛠️ Skills & Interests
+---
 
-Programming Languages: C, C++, Python, SQL
+## 🔗 Connect with Me
 
-Core Concepts: Data Structures & Algorithms
+- 📧 **Email:** payalarmy111@gmail.com  
+- 💼 **LinkedIn:** payal6269  
 
-Machine Learning: Basics & hands-on practice
+---
 
-Development: Problem solving & project building
-
-Interests: Exploring new technologies, continuous learning
-
-🔗 Connect with Me
-
-📧 Email: (payalarmy111@gmail.com)
-
-💼 LinkedIn: (payal6269)
-
-
-
-
-
-💡 “Learning today, building tomorrow.”                                                           💡 “Growing skills through curiosity and practice.”
+💡 **Learning today, building tomorrow.**
+                                                         💡 “Growing skills through curiosity and practice.”
